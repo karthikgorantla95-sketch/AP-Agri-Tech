@@ -57,7 +57,7 @@ if option == 'వ్యాధి నిర్ధారణ (AI Disease Detection)
         st.write("🧠 AI విశ్లేషిస్తోంది... (AI Analyzing...)")
         
         # Load Gemini 2.5 Flash (Fast & Multimodal)
-        model = genai.GenerativeModel('gemini-2.5-flash')
+        model = genai.GenerativeModel('gemini-3.5-flash-lite')
         
         # Crafting the prompt for AP Context
         prompt = """
